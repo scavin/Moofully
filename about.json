@@ -2,9 +2,9 @@
   "about_url": "https://meta.discourse.org/t/fully-a-full-width-discourse-theme/262833",
   "license_url": null,
   "components": [
-    "https://github.com/discourse/discourse-full-width-component.git"
+    "https://github.com/scavin/Moofully.git"
   ],
-  "name": "Fully Theme",
+  "name": "Moofully Theme",
   "color_schemes": {
   },
   "screenshots": ["screenshots/light.png", "screenshots/dark.png"]
